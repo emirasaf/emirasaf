@@ -1,13 +1,6 @@
-# 👋Hi I'm Emir!
+# Hi, I'm Emir 👋
 
-🚀 I develop web apps using React and NextJS.
+I design user interfaces and bring them to life with motion.
 
-🌱 I’m currently learning Firebase.
-
-## Contact Me
-
-You can contact me via Twitter.
-<!---
-emirasaf/emirasaf is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+- 🎨 Focused on UI/UX, from early ideas in Figma to animated prototypes.
+- 🧩 A designer who can also code, so my ideas don't have to stay in Figma.
